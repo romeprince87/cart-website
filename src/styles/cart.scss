@@ -1,0 +1,58 @@
+.cart-container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin: 5vmax auto;
+  width: 100vw;
+  h1 {
+    color: white;
+    text-transform: uppercase;
+    font-size: 4vmax;
+  }
+  .Cart-item-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: row;
+    background-color: rgb(118, 128, 212);
+    width: 70vw;
+    margin-left: 2vmax;
+    padding: 1vmax;
+    border-radius: 25px;
+    margin-bottom: 2vmax;
+    > article > h3 {
+      font-size: 2.5vmax;
+    }
+    > button {
+      font-size: 2.5vmax;
+      padding: 0.5vmax;
+    }
+    > p {
+      font-size: 2vmax;
+      font-weight: 400;
+    }
+    > svg {
+      color: orange;
+      font-size: 2vmax;
+      cursor: pointer;
+      &:hover {
+        color: red;
+      }
+    }
+  }
+  .aside-container {
+    background-color: rgb(75, 63, 143);
+    height: 80vh;
+    width: 20vw;
+    border-radius: 25px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    padding-left: 2vmax;
+    > h2 {
+      margin: 1.5vmax;
+      color: white;
+    }
+  }
+}

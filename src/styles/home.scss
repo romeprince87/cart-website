@@ -1,0 +1,33 @@
+.home-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  margin: 3vmax 5vmax;
+  padding: 3vmax;
+  flex-wrap: wrap;
+
+  .home-main-container {
+    background-color: rgb(118, 128, 212);
+    margin: 3vmax;
+    padding: 2vmax;
+    border-radius: 50px;
+    cursor: pointer;
+    > img {
+      box-shadow: 0 0 0 1px white;
+    }
+    transition: all 0.3s linear;
+    &:hover {
+      transform: scale(1.05);
+    }
+    > h3 {
+      font-size: 2vmax;
+      columns: white;
+    }
+    > button {
+      padding: 0.2vmax;
+      cursor: pointer;
+      font-size: 1.7vmax;
+      border-radius: 10px;
+    }
+  }
+}

@@ -1,0 +1,28 @@
+body {
+  background-color: $Tertiary;
+}
+
+nav {
+  background-color: $Primary;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: $Secondary;
+  padding: 1.2vmax 1.2vmax;
+  .cart-links {
+    font-size: 1.3vmax;
+    .cart-links-style {
+      color: white;
+      margin: 1vmax;
+      svg {
+        color: orange;
+      }
+      p {
+        position: absolute;
+        top: 2vmax;
+        right: 1.9vmax;
+        color: orange;
+      }
+    }
+  }
+}
